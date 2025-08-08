@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎯 Number Guessing Game!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dangrek&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+
+
+
+<h1 class="FrontTitle">2 PLAYERS Game</h1>    
+<div class="game"></div>
+<button class="play">Play</button>
+
+<div class="main">
+<div class="container">
+
+        <!-- First Player -->
+
+    <div class="box FirstUi Login">
+        <h2>Player 1</h2>
+        <input type="text" class="FirstName" placeholder="Enter Your Name">
+         <h3 class="FirstReady Ready">Ready</h3>
+        <p class="FirstNameError"></p>
+        <button class="FirstLogin">Login</button>
+    </div>
+
+        <!-- Second Player -->
+
+    <div class="box SecondUi Login">
+        <h2>Player 2</h2>
+        <input type="text" class="SecondName" placeholder="Enter Your Name">
+        <h3 class="SecondReady Ready">Ready</h3>
+        <p class="SecondNameError"></p>
+        <button class="SecondLogin">Login</button>
+    </div>
+
+</div>
+</div>
+
+<button class="Next">Next</button>
+
+<!-- First Player Turn -->
+
+<div class="FirstPlaybox">
+    <h2 class="FirstPlayer"></h2>
+    <h4>Enter A Number between 1-10</h4>
+    <input type="text" class="FirstInput">
+    <p class="FirstError"></p>
+    <button class="FirstBtn">Submit</button>
+</div>
+
+<!-- Second Player Turn -->
+
+<div class="SecondPlaybox">
+    <h2 class="SecondPlayer"></h2>
+    <h2 class="Chances">Remaining Lives: ❤ ❤ ❤ ❤ ❤</h2>
+    <h4>Enter A Number between 1-10</h4>
+    <input type="text" class="SecondInput">
+    <p class="SecondError"></p>
+    <button class="SecondBtn">Submit</button>
+</div>
+
+
+<!-- Second Player Win -->
+
+<div class="SecondWinBox WinBox">
+    <h2 class="win-h2">Player 2</h2>
+    <h1 class="title titles"></h1>
+</div>
+
+<!-- First Player Win -->
+
+<div class="FirstWinBox WinBox">
+    <h2 class="win-h2">Player 1</h2>
+    <h1 class="FirstTitle titles"></h1>
+</div>
+
+<script src="./JS/script.js"></script>
+</body>
+</html>

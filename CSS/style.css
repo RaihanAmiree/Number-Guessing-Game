@@ -1,0 +1,263 @@
+*{
+  margin: 0; 
+  padding: 0;
+  text-align: center;
+}
+body{
+  background-image: url("/Images/bg-2.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+}
+.main{
+  display: none;
+}
+.container{
+  margin-top: 150px !important;
+  width: 1300px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.box{
+  border-radius: 20px;
+  width: 600px;
+  height: 350px;
+  background-color: #efad93;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transition: 0.1s ease-in-out;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.box:hover{
+  box-shadow: 0 25px 35px -8px rgba(0, 0, 0, 0.15);
+}
+.FirstUi{
+  background-color: #fc988d;
+}
+.SecondUi{
+  background-color: #77c5f5;
+}
+button{
+  padding: 10px 40px;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 20px;
+  font-family: "Lexend", sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.1s ease-in-out;
+}
+button:hover{
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+.FirstLogin{
+  background: linear-gradient(to right, #6d1212, #B91C1C);
+}
+.FirstLogin:hover{
+  background: linear-gradient(to right, #2e0707, #771212);
+}
+.SecondLogin{
+  background: linear-gradient(to right, #0b2a6d, #153792);
+}
+.SecondLogin:hover{
+  background: linear-gradient(to right, #04112c, #0c1e51);
+}
+h2{
+  font-family: "Dangrek", sans-serif;
+  font-size: 50px;
+  font-weight: 300;
+}
+input{
+  width: 400px;
+  height: 50px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  transition: border 0.3s;
+  outline: none;
+}
+.FirstName:focus{
+  border: 5px solid rgb(255, 95, 95);
+}
+.SecondName:focus{
+  border: 5px solid rgb(95, 146, 255);
+}
+h3{
+  margin-top: 30px;
+  font-size: 75px;
+  font-family: "Fredoka", sans-serif;
+  display: none;
+}
+.FirstReady{
+  color: rgb(181, 17, 17);
+}
+.SecondReady{
+  color: rgb(16, 53, 95);
+}
+p{
+  color: rgb(138, 5, 5);
+  font-family:  "Fredoka", sans-serif; 
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.Next{
+  padding: 20px 50px;
+  color: black;
+  margin-top: 75px;
+  background: linear-gradient(to right, #fff201, #fcff46);
+  font-size: 30px;
+  opacity: 0;
+}
+.Next:hover{
+  background: linear-gradient(to right, #9b9402, #ced039);
+}
+
+.FirstPlaybox{
+  margin: auto;
+  border-radius: 20px;
+  width: 800px;
+  height: 450px;
+  background-color: #efad93;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transition: 0.1s ease-in-out;
+  padding: 20px;
+  box-sizing: border-box;
+  display: none;
+}
+h4{
+  margin-top: 30px;
+  font-size: 20px;
+  font-family: "lexend", sans-serif;
+}
+.FirstInput{
+  font-size: 25px;
+}
+.FirstInput:focus{
+  border: 5px solid rgb(255, 95, 95);
+}
+.FirstBtn{
+  background: linear-gradient(to right, #6d1212, #B91C1C);
+  font-size: 25px;
+}
+.FirstBtn:hover{
+  background: linear-gradient(to right, #2e0707, #771212);
+}
+
+.SecondPlaybox{
+  margin: auto;
+  border-radius: 20px;
+  width: 800px;
+  height: 450px;
+  background-color: #8fd3fe;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transition: 0.1s ease-in-out;
+  padding: 20px;
+  box-sizing: border-box;
+  display: none;
+}
+h4{
+  margin-top: 30px;
+  font-size: 20px;
+  font-family: "lexend", sans-serif;
+}
+.SecondInput{
+  font-size: 25px;
+}
+.SecondInput:focus{
+  border: 5px solid rgb(95, 146, 255);
+}
+.SecondBtn{
+  background: linear-gradient(to right, #0b2a6d, #153792);
+  font-size: 25px;
+}
+.SecondBtn:hover{
+  background: linear-gradient(to right, #04112c, #0c1e51);
+}
+
+.win-h2{
+  font-size: 75px;
+}
+.WinBox{
+  margin: auto;
+  border-radius: 20px;
+  width: 750px;
+  height: 350px;
+  background-color: #8fd3fe;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  transition: 0.1s ease-in-out;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.SecondWinBox{
+  display: none;
+}
+.FirstWinBox{
+  background-color: #efad93;;
+  display: none;
+}
+.Chances{
+  margin-top: 0px;
+  color: rgb(104, 38, 38);
+  margin: auto;
+  font-size: 30px;
+}
+.titles{
+   font-family: "Jua", sans-serif;
+   font-size: 80px;
+}
+.FirstTitle{
+  color: rgb(142, 5, 5);
+}
+.title{
+  color: #091943;
+}
+.FrontTitle{
+  font-size: 75px;
+  color: rgb(234, 255, 0);
+  margin-top: 50px;
+  font-family:  "Fredoka", sans-serif; 
+}
+.play{
+  position: absolute;
+  font-size: 30px;
+  width: 200px;
+  height: 75px;
+  color: black;
+  background: linear-gradient(to right, #fff201, #fcff46);
+  
+}
+.play:hover{
+  background: linear-gradient(to right, #9b9402, #ced039);
+}
+.game{
+  border: solid 15px black;
+  border-radius: 20px;
+  margin: auto;
+  width: 500px;
+  height: 300px;
+  background-color: #9b9402;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  background-image: url(/Images/Thumbnail.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.1s ease-in-out;
+}
+.game:hover{
+  background-image: url(/Images/Thumbnail-hover.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+
